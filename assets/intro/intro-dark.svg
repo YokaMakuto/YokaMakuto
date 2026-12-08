@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="260" viewBox="0 0 800 260" role="img" aria-labelledby="title description">
+  <title id="title">Assil Abderrezak</title>
+  <desc id="description">A geometric diagram of a six-step random walk. A lime path makes one choice at each step. The smaller dots represent less probable outcomes.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .sample-route {
+        stroke-dasharray: 1;
+        animation: trace-route 1.4s ease-out both;
+      }
+      @keyframes trace-route {
+        from { stroke-dashoffset: 1; }
+        to { stroke-dashoffset: 0; }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="card"><rect x="1" y="1" width="798" height="258" rx="12"/></clipPath>
+  </defs>
+  <rect x=".5" y=".5" width="799" height="259" rx="12" fill="#111e19" stroke="#3b5547"/>
+  <g clip-path="url(#card)">
+    <path d="M633 0H800V260H495Z" fill="#192e25"/>
+    <path d="M633 0 495 260" stroke="#3b5547"/>
+    <polygon points="462,129 702,225 714,238 474,142" fill="#567760"/>
+    <polygon points="762,33 702,225 714,238 774,46" fill="#567760" stroke="#25463a"/>
+    <polygon points="462,129 762,33 702,225" fill="#25463a"/>
+    <path d="M462,129L512,113 M462,129L502,145 M512,113L562,97 M512,113L552,129 M502,145L552,129 M502,145L542,161 M562,97L612,81 M562,97L602,113 M552,129L602,113 M552,129L592,145 M542,161L592,145 M542,161L582,177 M612,81L662,65 M612,81L652,97 M602,113L652,97 M602,113L642,129 M592,145L642,129 M592,145L632,161 M582,177L632,161 M582,177L622,193 M662,65L712,49 M662,65L702,81 M652,97L702,81 M652,97L692,113 M642,129L692,113 M642,129L682,145 M632,161L682,145 M632,161L672,177 M622,193L672,177 M622,193L662,209 M712,49L762,33 M712,49L752,65 M702,81L752,65 M702,81L742,97 M692,113L742,97 M692,113L732,129 M682,145L732,129 M682,145L722,161 M672,177L722,161 M672,177L712,193 M662,209L712,193 M662,209L702,225" fill="none" stroke="#6f8d80" stroke-width="1"/>
+    <g fill="#adc7b5">
+    <circle cx="462" cy="129" r="4.80"/>
+    <circle cx="512" cy="113" r="3.39"/>
+    <circle cx="502" cy="145" r="3.39"/>
+    <circle cx="562" cy="97" r="2.40"/>
+    <circle cx="552" cy="129" r="3.39"/>
+    <circle cx="542" cy="161" r="2.40"/>
+    <circle cx="612" cy="81" r="1.70"/>
+    <circle cx="602" cy="113" r="2.94"/>
+    <circle cx="592" cy="145" r="2.94"/>
+    <circle cx="582" cy="177" r="1.70"/>
+    <circle cx="662" cy="65" r="1.20"/>
+    <circle cx="652" cy="97" r="2.40"/>
+    <circle cx="642" cy="129" r="2.94"/>
+    <circle cx="632" cy="161" r="2.40"/>
+    <circle cx="622" cy="193" r="1.20"/>
+    <circle cx="712" cy="49" r="0.85"/>
+    <circle cx="702" cy="81" r="1.90"/>
+    <circle cx="692" cy="113" r="2.68"/>
+    <circle cx="682" cy="145" r="2.68"/>
+    <circle cx="672" cy="177" r="1.90"/>
+    <circle cx="662" cy="209" r="0.85"/>
+    <circle cx="762" cy="33" r="0.60"/>
+    <circle cx="752" cy="65" r="1.47"/>
+    <circle cx="742" cy="97" r="2.32"/>
+    <circle cx="732" cy="129" r="2.68"/>
+    <circle cx="722" cy="161" r="2.32"/>
+    <circle cx="712" cy="193" r="1.47"/>
+    <circle cx="702" cy="225" r="0.60"/>
+    </g>
+    <polyline points="462,129 512,113 552,129 602,113 642,129 682,145 732,129" fill="none" stroke="#12241d" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline class="sample-route" pathLength="1" points="462,129 512,113 552,129 602,113 642,129 682,145 732,129" fill="none" stroke="#d7ef9a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="462" cy="129" r="6" fill="#25463a" stroke="#d7ef9a" stroke-width="2"/>
+    <path d="M732 122l7 7-7 7-7-7z" fill="#d7ef9a" stroke="#12241d" stroke-width="1.5"/>
+  </g>
+  <text x="42" y="56" fill="#adceba" font-family="Consolas, 'Liberation Mono', monospace" font-size="23" letter-spacing=".6">@YokaMakuto</text>
+  <g fill="#f0f5e8" font-family="Arial, 'Liberation Sans', sans-serif" font-size="88" font-weight="700" letter-spacing="-5">
+    <text x="37" y="140">Assil</text>
+    <text x="37" y="218">Abderrezak</text>
+  </g>
+  <text x="727" y="33" text-anchor="end" fill="#adceba" font-family="Consolas, 'Liberation Mono', monospace" font-size="17" letter-spacing=".7">SIX DECISIONS</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="42" viewBox="0 0 128 42" role="img" aria-labelledby="title">
+  <title id="title">LinkedIn</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .accent {
+        stroke-dasharray: 1;
+        animation: arrive .7s ease-out 820ms both;
+      }
+      @keyframes arrive {
+        from { stroke-dashoffset: 1; }
+        to { stroke-dashoffset: 0; }
+      }
+    }
+  </style>
+  <rect x=".5" y=".5" width="127" height="41" rx="8" fill="#172521" stroke="#506858"/>
+  <g transform="translate(13 11) scale(.15625)"><path fill="#0076b2" d="M116 3H12a8.91 8.91 0 00-9 8.8v104.42a8.91 8.91 0 009 8.78h104a8.93 8.93 0 009-8.81V11.77A8.93 8.93 0 00116 3z"/><path fill="#fff" d="M21.06 48.73h18.11V107H21.06zm9.06-29a10.5 10.5 0 11-10.5 10.49 10.5 10.5 0 0110.5-10.49M50.53 48.73h17.36v8h.24c2.42-4.58 8.32-9.41 17.13-9.41C103.6 47.28 107 59.35 107 75v32H88.89V78.65c0-6.75-.12-15.44-9.41-15.44s-10.87 7.36-10.87 15V107H50.53z"/></g>
+  <text x="42" y="26" fill="#f0f5e8" font-family="Arial, 'Liberation Sans', sans-serif" font-size="15" font-weight="700">LinkedIn</text>
+  <path d="M108 24l6-6 m-5 0h5v5" fill="none" stroke="#adceba" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="accent" pathLength="1" d="M12 39H116" fill="none" stroke="#9cb983" stroke-width="1" stroke-linecap="round"/>
+</svg>

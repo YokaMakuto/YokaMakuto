@@ -2,7 +2,9 @@
 
 GitHub displays the root README of the public `YokaMakuto/YokaMakuto` repository on the profile. Publish the README and its referenced assets together to the default branch. [GitHub profile README requirements](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme)
 
-Edit the introduction in the root README. The stack logos are local SVGs and include alt text in the README. [Devicon v2.18.0](https://github.com/devicons/devicon/tree/v2.18.0) · [Icon license](../assets/stack/LICENSE)
+Edit the introduction and contact links in the root README. The theme-specific header SVGs visualize a six-step random walk with two equally likely actions per step. Each node marks a reachable state, with its area proportional to the chance of reaching that state on that step. The lime line traces one possible sequence. The contact buttons use a short animated underline. Visitors who prefer reduced motion see the complete lines immediately. Run `python scripts/generate_intro.py` to regenerate the headers and contact buttons. [Gmail artwork](https://github.com/simple-icons/simple-icons/blob/develop/icons/gmail.svg) · [LinkedIn artwork](https://github.com/devicons/devicon/blob/v2.18.0/icons/linkedin/linkedin-original.svg)
+
+The stack logos are local SVGs and include alt text in the README. [Devicon v2.18.0](https://github.com/devicons/devicon/tree/v2.18.0) · [Icon license](../assets/stack/LICENSE)
 
 The CUDA tile uses the NVIDIA mark from Simple Icons. [NVIDIA icon source](https://github.com/simple-icons/simple-icons/blob/develop/icons/nvidia.svg)
 
@@ -26,6 +28,12 @@ Update the combined total and repository count in [the counter SVG](../assets/co
 ## Rendered previews
 
 [Light desktop](previews/light.png) · [Dark desktop](previews/dark.png) · [Dark mobile](previews/mobile-dark.png)
+
+## GitHub activity
+
+The profile displays locally stored light and dark Pac-Man animations and a dated 31-day chart based on the contribution calendar GitHub shows to visitors. The activity workflow refreshes these SVGs daily after it is published to the default branch. It can also be run from **Actions → Refresh profile activity**. [Pac-Man contribution graph](https://github.com/abozanona/pacman-contribution-graph)
+
+To refresh the daily chart locally, run `python scripts/generate_activity.py`.
 
 ## Research plate
 

@@ -1,7 +1,25 @@
-<h1 align="center">Assil Abderrezak</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/intro/intro-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/intro/intro-light.svg">
+    <img src="assets/intro/intro-light.svg" width="800" alt="Assil Abderrezak">
+  </picture>
+</h1>
+
+<table align="center">
+  <tr>
+    <td width="800">
+      <a href="scripts/generate_intro.py"><img src="assets/intro/note-marker.svg" align="right" width="44" height="44" alt="Header illustration source"></a>
+      <p><strong>AI engineering student at ENSTA&nbsp;Algiers</strong></p>
+      <p>I study reinforcement learning and how agents make decisions under uncertainty. I experiment in Python and practice competitive programming in C++.</p>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  I’m an AI engineering student at <strong>ENSTA Algiers</strong> studying how agents learn under uncertainty.
+  <a href="mailto:boukhennoufa.assil.ao@gmail.com"><img src="assets/intro/email-button.svg" width="112" height="42" alt="Email Assil"></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/boukhennoufaassilabderrezak/"><img src="assets/intro/linkedin-button.svg" width="128" height="42" alt="Assil on LinkedIn"></a>
 </p>
 
 <p align="center">
@@ -28,4 +46,20 @@
 
 <p align="center">
   <img src="assets/code-count.svg" alt="326,782 lines of code across 23 public and private repositories" width="344">
+</p>
+
+## GitHub activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/activity/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/activity/pacman-contribution-graph.svg">
+    <img src="assets/activity/pacman-contribution-graph.svg" width="800" alt="Pac-Man animation through my GitHub contribution calendar">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/YokaMakuto">
+    <img src="assets/activity/daily-contributions.svg" width="800" alt="Daily contribution counts from my GitHub profile for the most recent 31 days in the chart">
+  </a>
 </p>

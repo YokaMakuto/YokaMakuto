@@ -1,0 +1,43 @@
+name: Refresh profile activity
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "27 2 * * *"
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/profile-activity.yml
+      - scripts/generate_activity.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Generate Pac-Man contribution graphs
+        uses: abozanona/pacman-contribution-graph@70945878b1118303b37b88060fc7145e1a57d7b1
+        with:
+          github_user_name: ${{ github.repository_owner }}
+      - name: Generate daily activity chart
+        run: python3 scripts/generate_activity.py
+      - name: Publish graph updates
+        run: |
+          cp dist/pacman-contribution-graph.svg dist/pacman-contribution-graph-dark.svg assets/activity/
+          git add -- assets/activity/daily-contributions.svg assets/activity/pacman-contribution-graph.svg assets/activity/pacman-contribution-graph-dark.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh profile activity graphs"
+          git push origin HEAD:main
