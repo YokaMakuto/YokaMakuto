@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="76" viewBox="0 0 344 76" role="img" aria-labelledby="title">
+  <title id="title">326,782 lines of code across 23 public and private repositories</title>
+  <rect x=".5" y=".5" width="343" height="75" rx="8" fill="#172521" stroke="#3C5045"/>
+  <text x="21" y="50" fill="#DDF2AA" font-family="Consolas, 'Liberation Mono', monospace" font-size="39" font-weight="700" letter-spacing="-1.5">326,782</text>
+  <path d="M174 21v34" stroke="#506258"/>
+  <text x="192" y="34" fill="#F3F7EC" font-family="Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="700" letter-spacing="1">LINES OF CODE</text>
+  <text x="192" y="52" fill="#A6BCAB" font-family="Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing=".9">ALL 23 REPOS</text>
+</svg>
