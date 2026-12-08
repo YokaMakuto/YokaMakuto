@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Assil%20Abderrezak&fontSize=54&fontColor=FFFFFF&fontAlign=50&fontAlignY=36&desc=AI%20Engineering%20%7C%20Systems%20Security%20%7C%20Olympiad%20Mathematics&descSize=17&descAlign=50&descAlignY=60&animation=fadeIn&color=0:020617,50:00FF9C,100:0D1117" width="100%" alt="Assil Abderrezak cyber terminal header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Assil%20Abderrezak&fontSize=54&fontColor=FFFFFF&fontAlign=50&fontAlignY=36&desc=AI%20Engineering%20%7C%20&descSize=17&descAlign=50&descAlignY=60&animation=fadeIn&color=0:020617,50:00FF9C,100:0D1117" width="100%" alt="Assil Abderrezak cyber terminal header"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2400&pause=500&color=00FF9C&center=true&vCenter=true&width=850&lines=assil%40github%3A~%24+boot+--cyber-profile;AI+engineering+student+%40+ENSTA;systems+%2B+security+%2B+algorithms;building+fast%2C+clean%2C+useful+software" alt="Typing terminal intro"/>
 
@@ -26,9 +26,9 @@
 │ Identity   Assil Abderrezak BOUKHENNOUFA                                     │
 │ Location   Algiers, Algeria                                                  │
 │ Runtime    AI Engineering Student @ ENSTA                                    │
-│ Kernel     Artificial Intelligence, Advanced Systems, Security Research      │
+│ Kernel     Artificial Intelligence,                                          │
 │ Shell      C++ / Python / TypeScript / Linux                                 │
-│ Focus      systems, AI, algorithms, security, and web architecture           │
+│ Focus      AI, algorithms , and web architecture                             │
 │ Protocol   build fast, keep it clean, make it useful                         │
 └──────────────────────────────────────────────────────────────────────────────┘
 </code></pre>
